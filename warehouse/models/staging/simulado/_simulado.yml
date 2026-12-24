@@ -1,0 +1,21 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+version: 2
+
+sources:
+  - name: simulado
+    description: >
+      Operação SIMULADA de um escritório de assessoria, gerada por
+      pipeline/lastro/simulation/advisory.py com semente fixa. Clientes,
+      assessores, fluxos e receitas são fictícios; os produtos rendem o retorno
+      de mercado do mês (multimercado, fundo de ações e previdência com séries
+      sintéticas derivadas do mercado). Toda linha carrega origem = 'SIMULADO'.
+    tables:
+      - name: produto
+      - name: equipe
+      - name: assessor
+      - name: cliente
+      - name: posicao_mensal
+        description: Grão cliente x produto x mês. Fluxos lançados no fim do mês.
+      - name: movimentacao
+      - name: oportunidade
+      - name: troca_assessor
