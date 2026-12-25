@@ -72,7 +72,7 @@ pydantic==2.14.4
 pydantic-core==2.50.5
 pygments==2.21.0
 pytest==9.2.0
-python-dateutil==2.9.0.post0
+python-dateutil==4.0.0
 python-discovery==1.9.14
 python-dotenv==1.2.4
 python-slugify==9.2.1
